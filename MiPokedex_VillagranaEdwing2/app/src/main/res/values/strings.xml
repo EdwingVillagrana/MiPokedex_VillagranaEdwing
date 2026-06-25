@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">MiPokedex_VillagranaEdwing</string>
+    <string name="pokemon">Pikachu</string>
+    <string name="numero">#25</string>
+    <string name="altura">Altura</string>
+    <string name="altura_pikachu">0.4m</string>
+    <string name="peso_pikachu">6.0kg</string>
+    <string name="habilidad_pikachu">Elec. Estática</string>
+    <string name="peso">Peso</string>
+    <string name="habilidad">Habilidad</string>
+    <string name="descripcion">Cuando se enfada, este Pokemon descarga la energía que almacena en el interior de las bolsas de las mejillas.</string>
+    <string name="tipo">Eléctrico</string>
+</resources>
